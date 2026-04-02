@@ -21,7 +21,7 @@ seaborn>=0.13.0
 # API和Web服务
 fastapi~=0.115.11
 uvicorn~=0.34.0
-aiohttp==3.9.3
+aiohttp==3.13.4
 aiohttp-retry==2.9.1
 websockets==10.4
 unidiff~=0.7.5
