@@ -100,7 +100,7 @@
 		"typedoc": "^0.27.5",
 		"typescript": "^5.7.2",
 		"url": "^0.11.0",
-		"vitest": "^3.2.4"
+		"vitest": "^4.1.0"
 	},
 	"engines": {
 		"node": ">=18.0.0"
